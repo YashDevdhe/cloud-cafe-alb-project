@@ -1,0 +1,30 @@
+body{
+    margin:0;
+    font-family:Arial,sans-serif;
+    background:linear-gradient(135deg,#ff9966,#ff5e62);
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.container{
+    background:white;
+    padding:40px;
+    border-radius:20px;
+    text-align:center;
+    box-shadow:0 10px 30px rgba(0,0,0,0.2);
+}
+
+h1{
+    color:#ff5722;
+}
+
+.status{
+    background:#28a745;
+    color:white;
+    padding:10px 20px;
+    border-radius:20px;
+    display:inline-block;
+    margin:15px 0;
+}
